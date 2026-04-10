@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cursos</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: #f4f4f4;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background-color: white;
+            width: 200px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Cursos Online</h1>
+
+    <div class="container">
+        <div class="card" id="card1">
+            <h2>HTML</h2>
+            <button onclick="mudarCor('card1', '#ffb6c1')">Mudar cor</button>
+        </div>
+
+        <div class="card" id="card2">
+            <h2>CSS</h2>
+            <button onclick="mudarCor('card2', '#add8e6')">Mudar cor</button>
+        </div>
+
+        <div class="card" id="card3">
+            <h2>JavaScript</h2>
+            <button onclick="mudarCor('card3', '#d8b4f8')">Mudar cor</button>
+        </div>
+    </div>
+
+    <script>
+        function mudarCor(id, cor) {
+            document.getElementById(id).style.backgroundColor = cor;
+        }
+    </script>
+
+</body>
+</html>

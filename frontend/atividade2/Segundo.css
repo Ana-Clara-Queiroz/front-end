@@ -1,0 +1,17 @@
+body {
+font-family: Arial, sans-serif;
+}
+.caixaA {
+background-color: rgb(160, 237, 240);
+padding: 20px;
+border: 2px solid rgb(11, 151, 233); margin: 30px; width: 300px;
+margin: 30px;
+width: 300px;
+}
+.caixaB {
+background-color: rgb(240, 160, 236);
+padding: 20px;
+border: 2px solid rgb(233, 11, 166); margin: 30px; width: 300px;
+margin: 70px;
+width: 300px;
+}
